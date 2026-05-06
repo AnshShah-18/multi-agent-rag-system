@@ -1,0 +1,9 @@
+Qdrant is a vector database optimized for semantic similarity search and vector retrieval.
+
+LangGraph orchestrates multi-agent AI workflows.
+
+Redis is used for caching and distributed state management.
+
+Neo4j stores graph relationships and supports graph traversal queries.
+
+FastAPI is used to build Python backend APIs.
