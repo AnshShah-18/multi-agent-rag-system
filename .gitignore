@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Next.js
+.next/
+node_modules/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
